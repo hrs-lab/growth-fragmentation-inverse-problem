@@ -1,0 +1,108 @@
+{
+  "alpha_consistency": [
+    {
+      "alpha": 0.0815,
+      "inside": true,
+      "interval": [
+        0.08003756862339417,
+        0.08170554378759247
+      ],
+      "t_star": 4.19
+    },
+    {
+      "alpha": 0.0119,
+      "inside": true,
+      "interval": [
+        0.011824632065082177,
+        0.012090662201987502
+      ],
+      "t_star": 5.08
+    },
+    {
+      "alpha": 9.71e-05,
+      "inside": true,
+      "interval": [
+        9.647009750109439e-05,
+        9.887795515967627e-05
+      ],
+      "t_star": 7.12
+    },
+    {
+      "alpha": 2.07e-06,
+      "inside": true,
+      "interval": [
+        2.024182565491026e-06,
+        2.0770515310339783e-06
+      ],
+      "t_star": 8.65
+    },
+    {
+      "alpha": 1.69e-08,
+      "inside": true,
+      "interval": [
+        1.6483510433022334e-08,
+        1.6930042855782652e-08
+      ],
+      "t_star": 10.48
+    },
+    {
+      "alpha": 3.61e-10,
+      "inside": true,
+      "interval": [
+        3.557354330640061e-10,
+        3.655706249684269e-10
+      ],
+      "t_star": 11.9
+    }
+  ],
+  "asymptotics_omega20": {
+    "C_exact_over_asymptotic": 0.9888637018592521,
+    "m_exact_over_asymptotic": 1.0062430123980985,
+    "tail_exact_over_asymptotic": 0.998341887787756
+  },
+  "kernels": {
+    "beta22": {
+      "K_at_2": 0.5,
+      "min_abs_nu_on_band_6.3": 0.01117865898980886
+    },
+    "cosine_hump": {
+      "K_at_2": 0.5000000000001109,
+      "min_abs_nu_on_band_6.3": 0.011573651484121865
+    },
+    "triangular": {
+      "K_at_2": 0.5000000000000002,
+      "min_abs_nu_on_band_6.3": 0.010891118912628115
+    },
+    "uniform": {
+      "K_at_2": 0.5,
+      "min_abs_nu_on_band_6.3": 0.013363172100075036
+    }
+  },
+  "lattice_thresholds": {
+    "P_c": 0.34657359027997264,
+    "h_c": 18.129440567308777
+  },
+  "multiplier_asymptotic": {
+    "exact_over_asymptotic": 0.9982029352835643,
+    "t": 50.0
+  },
+  "plancherel_exp": {
+    "lhs": 0.375,
+    "rel_error": 0.0,
+    "rhs": 0.375
+  },
+  "reference_values": {
+    "m_omega_10": 0.0001224293437307412,
+    "source_tail_10": 0.1772469438227373,
+    "tilde_R_s_3": -2.0,
+    "tilde_nu_2": 2.0
+  },
+  "uniform_minus_beta_moments": {
+    "s=2": 0.2857142857142857,
+    "s=3": 1.0
+  },
+  "window_ratio": {
+    "rho": 0.5022705708524852,
+    "rho_sq": 0.2522757263444813
+  }
+}
