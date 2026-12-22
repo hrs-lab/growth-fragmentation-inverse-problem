@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the manuscript and this repository."
+title: "Growth-fragmentation inverse problem: reference model and numerical experiments"
+type: software
+authors:
+  - family-names: Huang
+    given-names: Rongsheng
+    affiliation: "School of Science, Jimei University, Xiamen 361021, China"
+    email: hrs@jmu.edu.cn
+repository-code: "https://github.com/hrs-lab/growth-fragmentation-inverse-problem"
+license: MIT
+version: "1.0.0"
+date-released: "2026-12-22"
+keywords:
+  - inverse problem
+  - growth-fragmentation equation
+  - Mellin transform
+  - identifiability
+  - regularization
+preferred-citation:
+  type: article
+  title: "Inverse problem for division mechanisms in growth-fragmentation equations: observation thresholds, stability, and logarithmic rates"
+  authors:
+    - family-names: Huang
+      given-names: Rongsheng
+      affiliation: "School of Science, Jimei University, Xiamen 361021, China"
+      email: hrs@jmu.edu.cn
